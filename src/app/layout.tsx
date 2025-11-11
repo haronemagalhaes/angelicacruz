@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Angélica Cruz | Nutricionista",
   description: "Nutrição com leveza, consciência e propósito.",
   icons: {
-    icon: "/teste.png", // ícone do navegador
+    icon: "/image.png", // ícone do navegador
   },
   openGraph: {
     title: "Angélica Cruz | Nutricionista",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Angélica Cruz | Nutricionista",
     images: [
       {
-        url: "/teste.png", // ✅ sua nova imagem
+        url: "/image.png", // ✅ sua nova imagem
         width: 1200,
         height: 630,
         alt: "Logo Angélica Cruz",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Angélica Cruz | Nutricionista",
     description: "Nutrição com leveza, consciência e propósito.",
-    images: ["/teste.png"], // mesma imagem
+    images: ["/image.png"], // mesma imagem
   },
 };
 
