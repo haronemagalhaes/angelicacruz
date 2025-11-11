@@ -82,8 +82,7 @@ export default function App() {
                 <h2 className={`text-[#90b8e3] ${playfair.className} text-sm`}>Sobre Angélica</h2>
                 <Separator className="bg-white/10" />
                 <p className="text-[#f8fafc]/80 text-[13px] leading-relaxed">
-                  Nutricionista comportamental apaixonada por ajudar pessoas a reconstruírem sua
-                  relação com a comida e com o corpo. Atendimentos online e presenciais.
+               Nutricionista comportamental dedicada a ajudar pessoas a reconstruírem sua relação com a comida e com o corpo. Atendimentos online e presenciais.
                 </p>
               </CardContent>
             </Card>
